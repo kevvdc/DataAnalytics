@@ -1,0 +1,4 @@
+model,grid,best,cv_auc,cv_auc_sd
+Logistic regression,"{'C': [0.001, 0.01, 0.1, 1, 10]}",{'C': 10},0.5068,0.0189
+Decision tree,"{'max_depth': [2, 3, 4, 6, 8, None], 'min_samples_leaf': [1, 10, 30, 60]}","{'max_depth': 8, 'min_samples_leaf': 10}",0.5185,0.0232
+k-nearest neighbors,"{'n_neighbors': [5, 11, 21, 31, 51, 75, 101], 'weights': ['uniform', 'distance']}","{'n_neighbors': 5, 'weights': 'uniform'}",0.5239,0.0112

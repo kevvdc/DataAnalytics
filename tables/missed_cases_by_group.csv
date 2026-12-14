@@ -1,0 +1,14 @@
+group,value,with_issues,missed,miss_rate,lo,hi
+gender,Female,101,49,0.4851,0.39,0.5814
+gender,Male,95,48,0.5053,0.4065,0.6036
+gender,Other,102,49,0.4804,0.3859,0.5763
+age_group,15-29,75,36,0.48,0.3707,0.5913
+age_group,30-44,73,36,0.4932,0.3817,0.6053
+age_group,45-59,65,33,0.5077,0.3892,0.6254
+age_group,60-79,85,41,0.4824,0.3792,0.587
+smoking_level,2-7 a day,48,21,0.4375,0.307,0.5772
+smoking_level,8-12 a day,180,92,0.5111,0.4386,0.5831
+smoking_level,13+ a day,70,33,0.4714,0.359,0.5868
+mental_health_status,Average,86,33,0.3837,0.288,0.4894
+mental_health_status,Good,101,57,0.5644,0.4671,0.6569
+mental_health_status,Poor,111,56,0.5045,0.4129,0.5958

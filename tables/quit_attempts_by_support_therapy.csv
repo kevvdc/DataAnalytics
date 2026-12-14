@@ -1,0 +1,8 @@
+factor,group,n,mean_smoking,mean_drinking
+therapy_history,Current,976,4.38,4.59
+therapy_history,None,1014,4.43,4.49
+therapy_history,Past,1010,4.51,4.54
+social_support,Moderate,752,4.55,4.52
+social_support,None,753,4.42,4.54
+social_support,Strong,781,4.35,4.5
+social_support,Weak,714,4.44,4.61

@@ -1,0 +1,13 @@
+step,action,rows_before,rows_after,cells_or_rows_affected,reason
+1,"Read file keeping the text ""None"" as a category",3000,3000,2187,"""None"" is an answer, not a blank; the file has no truly blank cells"
+2,Checked duplicate rows (with and without id),3000,3000,0,No duplicates found; nothing removed
+3,Checked text columns for stray spaces,3000,3000,0,No label problems found
+4,Dropped column name from the analysis file,3000,3000,3000,Synthetic personal identifier with no analytic value; kept in the original file and used only for the sample respondent table
+5,Set impossible age_started_smoking to missing and added a flag column,3000,3000,462,Start age is higher than current age; keeping the row preserves its other valid values
+6,Set impossible age_started_drinking to missing and added a flag column,3000,3000,505,Start age is higher than current age; keeping the row preserves its other valid values
+7,Flagged drinks_per_week = 0 (kept),3000,3000,20,May be a recent quitter or a light week; not impossible
+8,"IQR outliers in smokes_per_day: flagged, checked, kept",3000,3000,15,Values 19 to 21 are possible for a person
+9,"IQR outliers in drinks_per_week: flagged, checked, kept",3000,3000,42,Values 11 to 14 are possible for a person
+10,"IQR outliers in sleep_hours: flagged, checked, kept",3000,3000,22,Values 1.5 to 12.6 are possible for a person
+11,"IQR outliers in bmi: flagged, checked, kept",3000,3000,27,Values 9.1 to 43.9 are possible for a person
+12,Converted target has_health_issues from True/False to 1/0,3000,3000,3000,Required for modeling

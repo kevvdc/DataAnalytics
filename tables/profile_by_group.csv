@@ -1,0 +1,25 @@
+variable,group,n,percent,mean_cigarettes_per_day,mean_drinks_per_week,percent_health_issues,mean_income_usd,mean_quit_attempts_smoking,mean_quit_attempts_drinking
+gender,Female,1017,33.9,10.18,5.0,49.46,100604.15,4.33,4.63
+gender,Male,959,31.97,10.01,5.03,47.24,98815.48,4.38,4.53
+gender,Other,1024,34.13,9.9,4.98,52.15,97298.9,4.6,4.46
+age_group,15-29,705,23.5,9.93,5.1,50.64,98557.79,4.41,4.41
+age_group,30-44,711,23.7,9.92,4.91,50.77,99447.16,4.42,4.63
+age_group,45-59,672,22.4,10.11,4.89,48.96,96762.23,4.37,4.61
+age_group,60-79,912,30.4,10.15,5.08,48.57,100326.91,4.53,4.52
+education_level,None,420,14.0,10.16,4.93,45.24,99893.38,4.56,4.52
+education_level,Primary,417,13.9,10.15,4.98,50.36,102773.41,4.46,4.57
+education_level,Secondary,415,13.83,9.86,4.97,51.81,98815.66,4.46,4.6
+education_level,High School,428,14.27,10.18,4.96,50.93,102487.93,4.34,4.58
+education_level,College,409,13.63,10.09,5.08,48.66,91731.31,4.28,4.26
+education_level,University,464,15.47,9.91,4.98,49.14,98616.12,4.41,4.55
+education_level,Postgraduate,447,14.9,9.91,5.11,51.45,97878.05,4.56,4.69
+employment_status,Employed,581,19.37,9.98,4.94,51.12,98706.67,4.52,4.6
+employment_status,Retired,595,19.83,9.96,4.99,49.08,99988.23,4.36,4.67
+employment_status,Self-Employed,634,21.13,10.12,5.09,51.42,98673.04,4.54,4.51
+employment_status,Student,585,19.5,9.99,4.96,51.28,99389.77,4.45,4.44
+employment_status,Unemployed,605,20.17,10.11,5.01,45.45,97800.39,4.32,4.49
+marital_status,Divorced,572,19.07,10.1,4.9,48.43,95566.16,4.41,4.47
+marital_status,In a relationship,571,19.03,9.98,5.13,49.91,97804.93,4.47,4.7
+marital_status,Married,593,19.77,10.01,5.06,53.12,99008.31,4.45,4.34
+marital_status,Single,613,20.43,10.02,4.93,48.45,101370.24,4.56,4.59
+marital_status,Widowed,651,21.7,10.05,5.0,48.54,100384.32,4.32,4.6

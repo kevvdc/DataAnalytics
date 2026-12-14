@@ -1,0 +1,88 @@
+{
+  "versions": {
+    "pandas": "3.0.6",
+    "numpy": "2.5.4",
+    "scipy": "1.18.1",
+    "scikit-learn": "1.9.1",
+    "matplotlib": "3.11.2",
+    "seaborn": "0.13.2"
+  },
+  "md5": "bb78301c9d4fc57e6103aa1701645e57",
+  "default_missing": {
+    "education_level": 420,
+    "social_support": 753,
+    "therapy_history": 1014
+  },
+  "true_blank": 0,
+  "invalid_smoke": 462,
+  "invalid_drink": 505,
+  "invalid_either": 705,
+  "zero_drinks": 20,
+  "minors": 145,
+  "rows": 3000,
+  "cols_raw": 25,
+  "cols_clean": 26,
+  "country_unique": 243,
+  "country_max": 29,
+  "country_top": "Korea",
+  "city_unique": 2675,
+  "city_max": 8,
+  "city_top": "Port Jennifer",
+  "pearson": {
+    "r": -0.016000392805994985,
+    "p": 0.3809928196723607,
+    "lo": -0.051757256257154584,
+    "hi": 0.01979744272627331,
+    "rho": -0.011560817638295084,
+    "n": 3000
+  },
+  "max_corr": {
+    "a": "age_started_smoking",
+    "b": "age",
+    "r": 0.22549365987049194
+  },
+  "n_sig_raw": 0,
+  "n_sig_adj": 0,
+  "unique_names": 2944,
+  "demo_tests": {
+    "n": 25,
+    "sig_raw": 0,
+    "sig_adj": 0,
+    "min_p": 0.0747,
+    "max_eff": 0.0457
+  },
+  "health_level_tests": {
+    "n": 12,
+    "sig_raw": 0,
+    "sig_adj": 0,
+    "min_p": 0.3494
+  },
+  "income": {
+    "sig_adj": 0,
+    "max_abs_rho": 0.0221,
+    "chi_p": 0.4926227268617256,
+    "n_missing_expense_cols": 0
+  },
+  "quit_corr": {
+    "rho": -0.0233600103091517,
+    "p": 0.2008541772620539
+  },
+  "quit_tests": {
+    "n": 44,
+    "sig_raw": 2,
+    "sig_adj": 0,
+    "min_p": 0.0446,
+    "min_p_row": [
+      "Drinking",
+      "mental_health_status"
+    ]
+  },
+  "split": {
+    "train": 2400,
+    "test": 600,
+    "pos_all": 1490,
+    "pos_train": 1192,
+    "pos_test": 298
+  },
+  "selected": "k-nearest neighbors"
+}

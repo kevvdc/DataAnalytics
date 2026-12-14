@@ -1,0 +1,8 @@
+variable,spearman_rho,p,p_adjusted
+smokes_per_day,-0.0197,0.2818,0.4932
+drinks_per_week,-0.0199,0.2759,0.4932
+attempts_to_quit_smoking,-0.0065,0.7207,0.8408
+attempts_to_quit_drinking,0.0203,0.2653,0.4932
+sleep_hours,0.0105,0.5636,0.789
+bmi,-0.0023,0.9003,0.9003
+has_health_issues,-0.0221,0.2267,0.4932

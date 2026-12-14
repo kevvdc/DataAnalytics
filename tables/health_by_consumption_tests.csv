@@ -1,0 +1,13 @@
+measure,indicator,test,p,p_adjusted
+Cigarettes per day,Poor mental health,Chi-square,0.4891,0.7329
+Cigarettes per day,Never exercises,Chi-square,0.6058,0.7329
+Cigarettes per day,Poor diet quality,Chi-square,0.6078,0.7329
+Cigarettes per day,Health issues,Chi-square,0.4662,0.7329
+Cigarettes per day,Sleep hours,Kruskal-Wallis,0.5541,0.7329
+Cigarettes per day,BMI,Kruskal-Wallis,0.41,0.7329
+Drinks per week,Poor mental health,Chi-square,0.7329,0.7329
+Drinks per week,Never exercises,Chi-square,0.7079,0.7329
+Drinks per week,Poor diet quality,Chi-square,0.549,0.7329
+Drinks per week,Health issues,Chi-square,0.713,0.7329
+Drinks per week,Sleep hours,Kruskal-Wallis,0.6469,0.7329
+Drinks per week,BMI,Kruskal-Wallis,0.3494,0.7329

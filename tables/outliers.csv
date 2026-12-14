@@ -1,0 +1,12 @@
+column,lower_fence,upper_fence,flagged,flagged_min,flagged_max,decision
+age,-17.0,111.0,0,,,Keep
+annual_income_usd,-99594.12,297552.88,0,,,Keep
+children_count,-3.5,8.5,0,,,Keep
+smokes_per_day,2.0,18.0,15,19.0,21.0,Keep
+drinks_per_week,-1.5,10.5,42,11.0,14.0,Keep
+age_started_smoking,-5.0,51.0,0,,,Keep
+age_started_drinking,-5.0,51.0,0,,,Keep
+attempts_to_quit_smoking,-5.5,14.5,0,,,Keep
+attempts_to_quit_drinking,-5.5,14.5,0,,,Keep
+sleep_hours,2.44,10.54,22,1.5,12.6,Keep
+bmi,12.15,38.15,27,9.1,43.9,Keep

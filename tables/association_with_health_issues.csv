@@ -1,0 +1,21 @@
+column,test,effect,effect_size,p,p_adjusted
+gender,Chi-square,Cramér's V,0.04,0.0905,0.7014
+therapy_history,Chi-square,Cramér's V,0.0367,0.1321,0.7014
+diet_quality,Chi-square,Cramér's V,0.0351,0.1572,0.7014
+employment_status,Chi-square,Cramér's V,0.0457,0.1808,0.7014
+annual_income_usd,Mann-Whitney U,Std. mean diff.,-0.0439,0.2266,0.7014
+children_count,Mann-Whitney U,Std. mean diff.,0.0399,0.2657,0.7014
+age,Mann-Whitney U,Std. mean diff.,-0.0401,0.2729,0.7014
+attempts_to_quit_drinking,Mann-Whitney U,Std. mean diff.,0.0369,0.3108,0.7014
+mental_health_status,Chi-square,Cramér's V,0.0277,0.3156,0.7014
+exercise_frequency,Chi-square,Cramér's V,0.0321,0.3769,0.7021
+drinks_per_week,Mann-Whitney U,Std. mean diff.,-0.043,0.3862,0.7021
+marital_status,Chi-square,Cramér's V,0.036,0.4215,0.7025
+education_level,Chi-square,Cramér's V,0.0416,0.5182,0.7973
+social_support,Chi-square,Cramér's V,0.0256,0.5789,0.8269
+attempts_to_quit_smoking,Mann-Whitney U,Std. mean diff.,-0.0165,0.6329,0.8419
+age_started_smoking,Mann-Whitney U,Std. mean diff.,0.0164,0.7062,0.8419
+bmi,Mann-Whitney U,Std. mean diff.,-0.0074,0.7487,0.8419
+smokes_per_day,Mann-Whitney U,Std. mean diff.,0.0237,0.7578,0.8419
+age_started_drinking,Mann-Whitney U,Std. mean diff.,-0.0074,0.8555,0.9006
+sleep_hours,Mann-Whitney U,Std. mean diff.,-0.0076,0.984,0.984

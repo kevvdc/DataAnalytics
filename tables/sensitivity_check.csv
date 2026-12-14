@@ -1,0 +1,4 @@
+model,auc_all_rows,auc_invalid_rows_removed,train_rows_in_reduced_version
+Logistic regression,0.5068,0.5154,1843
+Decision tree,0.5185,0.4847,1843
+k-nearest neighbors,0.5239,0.5344,1843

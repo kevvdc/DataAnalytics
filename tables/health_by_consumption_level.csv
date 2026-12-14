@@ -1,0 +1,7 @@
+measure,level,n,pct_poor_mental,pct_never_exercise,pct_poor_diet,pct_has_health_issues,mean_sleep_hours,mean_bmi
+Cigarettes per day,2-7 a day,615,31.06,27.32,34.8,50.89,6.47,25.38
+Cigarettes per day,8-12 a day,1769,32.73,25.55,35.5,48.73,6.45,25.14
+Cigarettes per day,13+ a day,616,34.25,25.0,33.28,51.14,6.52,25.04
+Drinks per week,0-3 a week,762,32.28,25.07,36.48,50.39,6.5,25.01
+Drinks per week,4-6 a week,1539,33.33,26.45,34.18,49.9,6.48,25.22
+Drinks per week,7+ a week,699,31.76,25.18,34.76,48.35,6.42,25.24

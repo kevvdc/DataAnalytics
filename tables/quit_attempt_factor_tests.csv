@@ -1,0 +1,45 @@
+outcome,factor,test,effect,effect_size,p,p_adjusted
+Drinking,mental_health_status,Kruskal-Wallis,Epsilon squared,0.0021,0.0446,0.7898
+Smoking,children_count,Spearman,rho,-0.0364,0.0464,0.7898
+Smoking,age_started_drinking,Spearman,rho,0.0386,0.0539,0.7898
+Smoking,gender,Kruskal-Wallis,Epsilon squared,0.0017,0.0747,0.8213
+Drinking,marital_status,Kruskal-Wallis,Epsilon squared,0.0019,0.2281,0.9736
+Drinking,annual_income_usd,Spearman,rho,0.0203,0.2653,0.9736
+Drinking,drinks_per_week,Spearman,rho,0.0186,0.3084,0.9736
+Drinking,has_health_issues,Kruskal-Wallis,Epsilon squared,0.0003,0.3108,0.9736
+Smoking,sleep_hours,Spearman,rho,-0.0171,0.3482,0.9736
+Drinking,age,Spearman,rho,0.016,0.3801,0.9736
+Drinking,gender,Kruskal-Wallis,Epsilon squared,0.0006,0.4126,0.9736
+Smoking,age,Spearman,rho,0.0146,0.4226,0.9736
+Drinking,age_group,Kruskal-Wallis,Epsilon squared,0.0009,0.4249,0.9736
+Drinking,age_started_smoking,Spearman,rho,-0.0149,0.4536,0.9736
+Smoking,exercise_frequency,Kruskal-Wallis,Epsilon squared,0.0009,0.4591,0.9736
+Drinking,age_started_drinking,Spearman,rho,-0.0146,0.4651,0.9736
+Drinking,education_level,Kruskal-Wallis,Epsilon squared,0.0019,0.4713,0.9736
+Smoking,social_support,Kruskal-Wallis,Epsilon squared,0.0007,0.5637,0.9736
+Smoking,employment_status,Kruskal-Wallis,Epsilon squared,0.001,0.5649,0.9736
+Smoking,therapy_history,Kruskal-Wallis,Epsilon squared,0.0004,0.566,0.9736
+Smoking,has_health_issues,Kruskal-Wallis,Epsilon squared,0.0001,0.6329,0.9736
+Smoking,mental_health_status,Kruskal-Wallis,Epsilon squared,0.0003,0.6363,0.9736
+Smoking,marital_status,Kruskal-Wallis,Epsilon squared,0.0008,0.6475,0.9736
+Drinking,employment_status,Kruskal-Wallis,Epsilon squared,0.0008,0.6658,0.9736
+Drinking,drinking_level,Kruskal-Wallis,Epsilon squared,0.0003,0.6722,0.9736
+Smoking,smoking_level,Kruskal-Wallis,Epsilon squared,0.0002,0.6888,0.9736
+Smoking,age_started_smoking,Spearman,rho,0.0076,0.7037,0.9736
+Smoking,age_group,Kruskal-Wallis,Epsilon squared,0.0005,0.7047,0.9736
+Smoking,annual_income_usd,Spearman,rho,-0.0065,0.7207,0.9736
+Smoking,education_level,Kruskal-Wallis,Epsilon squared,0.0012,0.7445,0.9736
+Drinking,therapy_history,Kruskal-Wallis,Epsilon squared,0.0002,0.7599,0.9736
+Drinking,smokes_per_day,Spearman,rho,-0.0045,0.8049,0.9736
+Smoking,bmi,Spearman,rho,-0.0044,0.8096,0.9736
+Smoking,smokes_per_day,Spearman,rho,0.0027,0.8823,0.9736
+Drinking,bmi,Spearman,rho,-0.0025,0.8903,0.9736
+Drinking,diet_quality,Kruskal-Wallis,Epsilon squared,0.0001,0.8916,0.9736
+Drinking,social_support,Kruskal-Wallis,Epsilon squared,0.0002,0.9095,0.9736
+Drinking,children_count,Spearman,rho,0.0018,0.9199,0.9736
+Smoking,drinking_level,Kruskal-Wallis,Epsilon squared,0.0,0.9333,0.9736
+Drinking,sleep_hours,Spearman,rho,-0.0015,0.9358,0.9736
+Smoking,diet_quality,Kruskal-Wallis,Epsilon squared,0.0,0.9418,0.9736
+Drinking,smoking_level,Kruskal-Wallis,Epsilon squared,0.0,0.9419,0.9736
+Smoking,drinks_per_week,Spearman,rho,0.0011,0.9514,0.9736
+Drinking,exercise_frequency,Kruskal-Wallis,Epsilon squared,0.0,0.9943,0.9943

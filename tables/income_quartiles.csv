@@ -1,0 +1,5 @@
+income_quartile,n,income_min,income_max,pct_health_issues,mean_cigs,mean_drinks
+Q1 (lowest),750,560,49303,51.73,10.24,5.01
+Q2,750,49347,98571,48.8,9.91,5.07
+Q3,750,98662,148618,50.13,10.0,4.93
+Q4 (highest),750,148637,199951,48.0,9.98,4.99
